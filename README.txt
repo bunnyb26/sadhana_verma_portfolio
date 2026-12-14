@@ -1,15 +1,7 @@
-Sadhana Verma - portfolio website
-=================================
-Plain static site, no build step, no dependencies.
+Sadhana Verma - Graphic Designer Portfolio
 
-  index.html                  the website
-  images/                     all pictures used by the site
-  Sadhana_Verma_CV.docx       the CV (linked from the Download CV buttons)
+1. Sadhana_Verma_Portfolio_Website.html  - the full animated website. Double-click to open in Chrome, Edge or Safari. It is one self-contained file (all images are inside it), so it works offline, except the Google fonts which need internet.
+2. Sadhana_Verma_CV.docx - one-page CV (Word).
+3. images/ - the processed images used on the site (graphics, calendar, art, certificates), for reuse.
 
-Host it anywhere that serves static files:
-  - Netlify:       app.netlify.com/drop  -> drag this whole folder in
-  - GitHub Pages:  upload the contents to a repo, enable Pages
-  - Vercel / Cloudflare Pages / any web host: upload the folder as it is
-
-Keep index.html, images/ and the .docx in the same folder.
-Fonts (Syne, Manrope) load from Google Fonts when online.
+To put the site online: upload the HTML file to any static host (Netlify Drop, GitHub Pages, Vercel) and rename it to index.html.
