@@ -1,0 +1,27 @@
+HOSTING SADHANA VERMA PORTFOLIO
+Upload the CONTENTS of this folder (index.html at the top level). Nothing to build or install.
+
+Easiest (free, 2 minutes) - Netlify Drop
+ 1. Go to app.netlify.com/drop and sign up/log in.
+ 2. Drag this whole unzipped folder onto the page. You get a link like xyz.netlify.app.
+ 3. Site settings > Change site name to get a nicer address. Custom domain: Domain management.
+
+GitHub Pages
+ 1. New public repository, upload all files here (index.html must be in the root).
+ 2. Settings > Pages > Deploy from branch > main / root. Link: username.github.io/repo-name
+
+Vercel
+ 1. vercel.com > Add New > Project > upload the folder (or push to GitHub and import).
+
+Own domain / cPanel hosting
+ Upload all files into public_html. index.html is the home page.
+
+Files
+ index.html            the website (all images inside, about 14 MB)
+ Sadhana_Verma_CV.docx the CV (the Download CV buttons also work from the page itself)
+ 404.html, robots.txt  error page and search-engine rules
+ netlify.toml, vercel.json, .nojekyll  host settings, safe to leave
+
+Notes
+ - The page is large (14 MB); first load on slow mobile data takes a few seconds.
+ - To change text later, edit index.html in any code editor.
