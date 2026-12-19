@@ -1,7 +1,10 @@
-Sadhana Verma - Graphic Designer Portfolio
+SADHANA VERMA - GRAPHIC DESIGNER PORTFOLIO (complete package)
 
-1. Sadhana_Verma_Portfolio_Website.html  - the full animated website. Double-click to open in Chrome, Edge or Safari. It is one self-contained file (all images are inside it), so it works offline, except the Google fonts which need internet.
-2. Sadhana_Verma_CV.docx - one-page CV (Word).
-3. images/ - the processed images used on the site (graphics, calendar, art, certificates), for reuse.
+website/   Upload THIS folder's contents to your host. index.html is the whole site (images are inside it).
+           Also in it: CV (docx), 404.html, robots.txt, netlify.toml, vercel.json, .nojekyll, HOSTING-STEPS.txt
+images/    Every image used on the site as separate files, for reuse or backup (not needed for hosting).
+Sadhana_Verma_CV.docx   The one-page CV.
 
-To put the site online: upload the HTML file to any static host (Netlify Drop, GitHub Pages, Vercel) and rename it to index.html.
+Quick hosting: app.netlify.com/drop -> drag the "website" folder. See website/HOSTING-STEPS.txt for GitHub Pages, Vercel and cPanel.
+Edit text later: open website/index.html in any code editor.
+Note: personal details on the NCC certificates are covered in the images, and the campaign phone number is blurred.
